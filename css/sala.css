@@ -130,3 +130,18 @@ footer strong { margin-right: auto; }
   .label h3 { font-size: 1rem; }
   .label p { font-size: .82rem; }
 }
+
+.preview-controls { display: flex; justify-content: flex-end; margin-top: 16px; }
+.preview-controls button {
+  min-height: 44px;
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--muted);
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+.preview-controls button[aria-pressed="true"] { border-color: var(--cool); color: var(--cool); }
+.preview-controls button:focus-visible { outline: 3px solid var(--cool); outline-offset: 3px; }
+.preview-controls button[hidden] { display: none; }
