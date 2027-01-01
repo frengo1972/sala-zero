@@ -145,3 +145,17 @@ footer strong { margin-right: auto; }
 .preview-controls button[aria-pressed="true"] { border-color: var(--cool); color: var(--cool); }
 .preview-controls button:focus-visible { outline: 3px solid var(--cool); outline-offset: 3px; }
 .preview-controls button[hidden] { display: none; }
+
+
+/* Le copertine originali restano sempre disponibili come immagine statica. */
+.screen { position: relative; }
+.cover-motion {
+  position: absolute;
+  inset: 0;
+  display: none;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.cover-motion.is-playing { display: block; }
+.hero > .cover-motion { z-index: -2; }
